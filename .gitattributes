@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+lib/** linguist-vendored
+*.inl linguist-language=C++
+*.vert linguist-language=GLSL
+*.frag linguist-language=GLSL
